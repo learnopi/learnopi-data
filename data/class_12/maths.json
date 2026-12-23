@@ -1,0 +1,1 @@
+{"subject":"maths","class":"Class 12","updated_at":"2026-12-23T01:22:28.233Z","total":1,"questions":[{"id":"MA_C12_0001","difficulty":"Hard","category":"Calculus","q":"What is the derivative of x^3 with respect to x?","options":{"A":"x^2","B":"2x^2","C":"3x^2","D":"3x^3"},"ans":"C","exp":"By power rule d/dx(x^n) = n·x^(n-1), so d/dx(x^3) = 3x^2."}]}
